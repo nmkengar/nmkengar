@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nayan Mahadev Kengar 👋
 
-<!--
-**nmkengar/nmkengar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering | Mechanical Design | Robotics | Electronics
 
-Here are some ideas to get you started:
+Welcome to my engineering portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about engineering, robotics, mechanical design, and electronics. This portfolio showcases my projects, technical explorations, and practical implementations across different engineering domains.
+
+My work focuses on designing, developing, integrating, and experimenting with engineering systems, from mechanical components and electronic circuits to robotic systems and autonomous platforms.
+
+---
+
+### Engineering Domains
+
+- **Mechanical Design:** 3D CAD modelling, mechanical assemblies, and engineering design.
+- **Robotics:** ROS 2, robot simulation, motion planning, and autonomous systems.
+- **Electronics & Embedded Systems:** Circuit design, microcontrollers, sensors, and hardware integration.
+
+---
+
+More projects and technical documentation coming soon!
