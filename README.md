@@ -1,4 +1,4 @@
-# Nayan Kengar
+# Nayan Mahadev Kengar
 
 Mechanical Design | Robotics | Electronics | Engineering
 
@@ -127,5 +127,3 @@ Simulation: Gazebo, RViz2
 GitHub: https://github.com/nmkengar
 
 ---
-
-Engineering Ideas into Practical Solutions.
